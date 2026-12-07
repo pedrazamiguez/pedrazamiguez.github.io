@@ -131,7 +131,7 @@ A Digital Asset Management (DAM) platform used globally by enterprise clients.
 
 ## Education
 
-### HNC in Administration and Information Technology
+### Higher National Diploma in Administration and Information Technology
 *IES Punta del Verde | Graduated 2011*
 
 * Focused on software development and database management; capstone project combining Java and SQL.
