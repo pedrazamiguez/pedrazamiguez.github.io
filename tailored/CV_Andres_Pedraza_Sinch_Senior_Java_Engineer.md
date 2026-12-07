@@ -3,7 +3,7 @@
 
 ## Contact Information
 - **Email:** [pedraza.miguez@gmail.com](mailto:pedraza.miguez@gmail.com)
-- **Phone:** +34 665 604 912
+- **Phone:** +34 644 889 214
 - **LinkedIn:** [pedrazamiguez](https://www.linkedin.com/in/pedrazamiguez/)
 - **GitHub:** [pedrazamiguez](https://github.com/pedrazamiguez)
 - **Online CV:** [Andrés Pedraza Míguez](https://pedrazamiguez.github.io/tailored/CV_Andres_Pedraza_Sinch_Senior_Java_Engineer.html)

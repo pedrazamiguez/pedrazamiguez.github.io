@@ -86,19 +86,23 @@ When analyzing a JD:
 
 ## 5. Andrés's Core Profile & Strengths Summary
 - **Title**: Senior Java & Kotlin Engineer | Remote Contractor Specialist
-- **Experience**: 14+ years in software engineering.
+- **Experience**: 15+ years in software engineering (last enterprise role: Plexus Tech / Inditex Zara, Oct 2023 – Sep 2026).
+- **Featured Portfolio Projects**:
+  - **VoicePulse** (`https://github.com/pedrazamiguez/voice-pulse`): High-throughput event-driven voice agent & call center orchestration platform (Java 21, Spring Boot 3.5, Spring WebFlux/Netty, Apache Kafka KRaft, Redis 7, PostgreSQL 16, MCP, OpenTelemetry/Prometheus/Grafana, Gatling 10k-call load tests, Docker, ArchUnit, SDD).
+  - **SplitTrip** ([Google Play](https://play.google.com/store/apps/details?id=es.pedrazamiguez.splittrip), [splittrip.eu](https://splittrip.eu/), [GitHub](https://github.com/pedrazamiguez/split-trip)): Production multi-currency group expense & shared-pocket Android app (100% Kotlin, Jetpack Compose Material 3, multi-module Clean Architecture, Room offline-first + Firebase Auth/Firestore/Cloud Functions/FCM, Koin, Konsist, SonarQube, CI/CD).
 - **Core Specialties**:
-  - **Backend**: Java (up to Java 21), Spring Boot (2 & 3), Spring Cloud, Microservices, Hexagonal Architecture, REST, OpenAPI, AsyncAPI, Kafka, Avro.
-  - **Mobile / Hybrid**: Kotlin, Android Native, Jetpack Compose, Clean Architecture, Mobile App Rescue & Refactoring.
-  - **Databases & Search**: PostgreSQL, MongoDB, Redis, Elasticsearch & Kibana.
-  - **Cloud & DevOps**: AWS (EC2, S3, RDS), Azure, Docker, Jenkins, CI/CD, Bash scripting.
+  - **Backend**: Java (up to Java 21), Spring Boot (2 & 3), Spring WebFlux (Netty), Spring Cloud, Microservices, Hexagonal Architecture, REST, OpenAPI, AsyncAPI, Kafka (KRaft, Avro).
+  - **Mobile / Hybrid**: Kotlin, Android Native, Jetpack Compose, Clean Architecture, Room (Offline-First), Koin, Mobile App Rescue & Refactoring.
+  - **AI & Agentic Engineering**: MCP (Model Context Protocol), Specification-Driven Development (SDD), Agentic Workflows, Local RAG, LLM Tool Calling.
+  - **Databases & Search**: PostgreSQL, MongoDB, Redis, Elasticsearch & Kibana, Firebase/Firestore.
+  - **Cloud, Observability & DevOps**: AWS (EC2, S3, RDS), Azure, Docker, OpenTelemetry, Prometheus, Grafana, Gatling, Jenkins, GitHub Actions, CI/CD.
   - **Ways of Working**: Remote contractor for UK & global enterprises (Inditex/Zara, Brandworkz, Locassa), English fluency, software craftsmanship, mentorship, TDD/automated testing.
 
 ---
 
 ## 6. Job Application & Interview Tracking Protocol (`job-tracker`)
 When the user mentions applications, interviews, feedback, or salary queries:
-- **Private Data Protection**: The `applications/` folder is strictly git-ignored to protect recruiter names, salaries, and interview notes.
+- **Private Data Protection & Backup**: `applications` is strictly git-ignored (without trailing slash in `.gitignore` so symlinks are ignored too) and backed up externally. Run `make doctor` to verify the workspace & symlink setup (or `make link-tracker` on a fresh machine).
 - **Workflow**:
   - Maintain the master table in `applications/TRACKER.md`.
   - Maintain deep-dive company files in `applications/companies/<company_slug>.md`.

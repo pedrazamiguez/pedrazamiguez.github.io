@@ -22,6 +22,13 @@ All tracking data lives under `applications/`, which is **strictly excluded from
 - **`applications/TRACKER.md`**: The master pipeline dashboard table (Company, Role, Stage, Rate/Salary, Vibe, Next Step, Link).
 - **`applications/companies/<company_slug>.md`**: Dedicated dossier for each opportunity (e.g., `applications/companies/revolut.md`), initialized from `applications/companies/_template.md`.
 
+### ☁️ Local Workspace Check (`make doctor`)
+To verify that the private `applications` symlink is connected and strictly ignored by Git, run:
+```bash
+make doctor
+```
+On a fresh clone, run `make link-tracker` to recreate the symlink.
+
 ---
 
 ## 🛠️ Step-by-Step Procedures
